@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji"; color: #0f172a; background: #f8fafc; }
+
+.container { max-width: 1000px; margin: 0 auto; padding: 24px; }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.header h1 { font-size: 20px; margin: 0; }
+.header nav { display: flex; gap: 12px; }
+.header .brand { text-decoration: none; color: #0f172a; }
+.footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #e2e8f0; color: #475569; font-size: 12px; }
+
+.card { background: white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 900px) { .row { grid-template-columns: 1fr; } }
+
+.label { font-weight: 600; font-size: 12px; color: #334155; }
+.input, select, textarea { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; background: white; font-size: 14px; color: #0f172a; }
+.textarea { min-height: 120px; }
+
+.button { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 8px; border: 1px solid #0ea5e9; background: #0ea5e9; color: white; cursor: pointer; font-weight: 600; }
+.button.secondary { background: white; color: #0ea5e9; }
+.button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.slide { aspect-ratio: 16 / 9; border: 1px solid #e2e8f0; border-radius: 12px; background: white; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+.slide h3 { margin: 0; font-size: 20px; }
+.slide ul { margin: 0; padding-left: 18px; }
+.slide li { margin: 6px 0; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+
+.badge { font-size: 12px; padding: 4px 8px; border-radius: 999px; background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+
+.toolbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.status { font-size: 12px; color: #334155; }
